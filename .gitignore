@@ -1,0 +1,10 @@
+build/
+src/atlas/
+*.exe
+*.obj
+*.o
+*.res
+*.ini
+*.log
+__pycache__/
+.venv/

@@ -1,0 +1,1640 @@
+[
+  {
+    "id": 0,
+    "pose": "idle",
+    "direction": "NW",
+    "source": "idle.png",
+    "bounding_box": [
+      124,
+      8,
+      349,
+      364
+    ],
+    "hash": "2dac67c6bb88cedc60b7749797e71f233a13b0e476bb3a8d3658a9e226ecfccb"
+  },
+  {
+    "id": 1,
+    "pose": "idle",
+    "direction": "N",
+    "source": "idle.png",
+    "bounding_box": [
+      498,
+      19,
+      760,
+      363
+    ],
+    "hash": "95938e2eb9a5516e95b58a4bed70f56182a3140109c4184e8651a117198b710c"
+  },
+  {
+    "id": 2,
+    "pose": "idle",
+    "direction": "NE",
+    "source": "idle.png",
+    "bounding_box": [
+      911,
+      8,
+      1136,
+      364
+    ],
+    "hash": "1c4ca12507d0f8805430782b23c403a1dbb667dda5aef70793bf321c139502d2"
+  },
+  {
+    "id": 3,
+    "pose": "idle",
+    "direction": "W",
+    "source": "idle.png",
+    "bounding_box": [
+      126,
+      401,
+      353,
+      768
+    ],
+    "hash": "62301ff194e4b4163815c170ba1946f2881726bc703e1822daedb7ee56ef7729"
+  },
+  {
+    "id": 4,
+    "pose": "idle",
+    "direction": "CENTER",
+    "source": "idle.png",
+    "bounding_box": [
+      488,
+      398,
+      764,
+      770
+    ],
+    "hash": "f8fe92d900d02dfcfbaa982a37b86b8e33852df88a33d5699122558dec8544bd"
+  },
+  {
+    "id": 5,
+    "pose": "idle",
+    "direction": "E",
+    "source": "idle.png",
+    "bounding_box": [
+      907,
+      402,
+      1133,
+      769
+    ],
+    "hash": "e5a448aea9b2135b91a6a0acbd63ed2667637570759ab9373df9ffd32f46218c"
+  },
+  {
+    "id": 6,
+    "pose": "idle",
+    "direction": "SW",
+    "source": "idle.png",
+    "bounding_box": [
+      89,
+      809,
+      371,
+      1200
+    ],
+    "hash": "9c7fa48a79691c0ffd82b5b99c89df03db976ad63153630b7bd71e4158e9e778"
+  },
+  {
+    "id": 7,
+    "pose": "idle",
+    "direction": "S",
+    "source": "idle.png",
+    "bounding_box": [
+      487,
+      815,
+      769,
+      1201
+    ],
+    "hash": "8f77653e39f47a2475ec073927f59692e421f0846072e32de7cc6ab31a1aa2e2"
+  },
+  {
+    "id": 8,
+    "pose": "idle",
+    "direction": "SE",
+    "source": "idle.png",
+    "bounding_box": [
+      883,
+      806,
+      1168,
+      1202
+    ],
+    "hash": "7960560bbbe8e602546ffc9fe15bcc54709bc25517cca1500e5945ce5e3dca5f"
+  },
+  {
+    "id": 9,
+    "pose": "runA",
+    "direction": "NW",
+    "source": "runA.png",
+    "bounding_box": [
+      112,
+      12,
+      386,
+      380
+    ],
+    "hash": "77c342184a296afcd2c82161e8676a662db344c0a12749f7effd074cb112a140"
+  },
+  {
+    "id": 10,
+    "pose": "runA",
+    "direction": "N",
+    "source": "runA.png",
+    "bounding_box": [
+      509,
+      9,
+      765,
+      387
+    ],
+    "hash": "6dbdc9d68150b2d7d1e67161eecd1603344ff4f55b1a5e878b7cdf2841d767d8"
+  },
+  {
+    "id": 11,
+    "pose": "runA",
+    "direction": "NE",
+    "source": "runA.png",
+    "bounding_box": [
+      877,
+      17,
+      1147,
+      377
+    ],
+    "hash": "1eed4d84c2236998223d81bb96259681ab9943b3bc3e35934aaa64948280c67c"
+  },
+  {
+    "id": 12,
+    "pose": "runA",
+    "direction": "W",
+    "source": "runA.png",
+    "bounding_box": [
+      102,
+      418,
+      391,
+      787
+    ],
+    "hash": "0e3879151f4b9f5560073656020d74555428c7a44a20f24a55480a7815d8a17b"
+  },
+  {
+    "id": 13,
+    "pose": "runA",
+    "direction": "CENTER",
+    "source": "runA.png",
+    "bounding_box": [
+      481,
+      413,
+      784,
+      801
+    ],
+    "hash": "df8e883547fadef53a30400454eba0a074e9a3e3f552206056334890810402fa"
+  },
+  {
+    "id": 14,
+    "pose": "runA",
+    "direction": "E",
+    "source": "runA.png",
+    "bounding_box": [
+      871,
+      419,
+      1159,
+      785
+    ],
+    "hash": "7a705fb9ca200a7028ac967a4a52f2d862f478ab17203aa519f4fb57cbbfaf08"
+  },
+  {
+    "id": 15,
+    "pose": "runA",
+    "direction": "SW",
+    "source": "runA.png",
+    "bounding_box": [
+      80,
+      823,
+      391,
+      1210
+    ],
+    "hash": "02c3624ad989e8c8d7322bc3ccde48d5323ed2d1275f7924f50272eccd7c2b3b"
+  },
+  {
+    "id": 16,
+    "pose": "runA",
+    "direction": "S",
+    "source": "runA.png",
+    "bounding_box": [
+      484,
+      825,
+      783,
+      1219
+    ],
+    "hash": "8c8967caf185108557aa8f5bb8aeec2097ce435f6d2394d55b538db0dc815289"
+  },
+  {
+    "id": 17,
+    "pose": "runA",
+    "direction": "SE",
+    "source": "runA.png",
+    "bounding_box": [
+      880,
+      823,
+      1191,
+      1212
+    ],
+    "hash": "76913e93e613bd4ec08255a249bcdd7dfa631c9bf4347d51bde15acb947f820f"
+  },
+  {
+    "id": 18,
+    "pose": "runB",
+    "direction": "NW",
+    "source": "runB.png",
+    "bounding_box": [
+      115,
+      11,
+      396,
+      377
+    ],
+    "hash": "09c8810fe5ad7c7458e36d88e337ebac50110c01b5a6adb9d1c6795a784fb310"
+  },
+  {
+    "id": 19,
+    "pose": "runB",
+    "direction": "N",
+    "source": "runB.png",
+    "bounding_box": [
+      514,
+      7,
+      788,
+      376
+    ],
+    "hash": "635b47b7a1494e2d049d866f2676c5665bd20b83367516ee56ec33ec42ffabcc"
+  },
+  {
+    "id": 20,
+    "pose": "runB",
+    "direction": "NE",
+    "source": "runB.png",
+    "bounding_box": [
+      895,
+      10,
+      1174,
+      374
+    ],
+    "hash": "d1baa3fe423cbbe6734fb5f5d9780532fae71efa45e26d9020c5a197bcc9089b"
+  },
+  {
+    "id": 21,
+    "pose": "runB",
+    "direction": "W",
+    "source": "runB.png",
+    "bounding_box": [
+      121,
+      406,
+      404,
+      774
+    ],
+    "hash": "e32fc0335b8698c3d206c781f6856397ea1835e4b44e8f347f32261939f63849"
+  },
+  {
+    "id": 22,
+    "pose": "runB",
+    "direction": "CENTER",
+    "source": "runB.png",
+    "bounding_box": [
+      507,
+      395,
+      791,
+      782
+    ],
+    "hash": "fa5119c1cddddd005bc2ec8a43066654ea06e609a67c4b57548cd3059064dc54"
+  },
+  {
+    "id": 23,
+    "pose": "runB",
+    "direction": "E",
+    "source": "runB.png",
+    "bounding_box": [
+      898,
+      406,
+      1172,
+      775
+    ],
+    "hash": "9a8ebf79ee3a34220cd3b07052c974b5018a99afb48ea2169142df215a8b3cd9"
+  },
+  {
+    "id": 24,
+    "pose": "runB",
+    "direction": "SW",
+    "source": "runB.png",
+    "bounding_box": [
+      104,
+      805,
+      411,
+      1182
+    ],
+    "hash": "696d5d67f8cc45a19264957d9601be93045ca0e989af7b6fe2b358c72e2b694f"
+  },
+  {
+    "id": 25,
+    "pose": "runB",
+    "direction": "S",
+    "source": "runB.png",
+    "bounding_box": [
+      502,
+      802,
+      797,
+      1192
+    ],
+    "hash": "c3e3d3038f12079a93989b05128b1d44858433e0263df27c2f6227f6d3641b6f"
+  },
+  {
+    "id": 26,
+    "pose": "runB",
+    "direction": "SE",
+    "source": "runB.png",
+    "bounding_box": [
+      890,
+      803,
+      1205,
+      1186
+    ],
+    "hash": "580139310cbecafce618f5ac66f567c0f8fd4ef43b6a75f4deb40b88c52a17e3"
+  },
+  {
+    "id": 27,
+    "pose": "tapL",
+    "direction": "NW",
+    "source": "tapL.png",
+    "bounding_box": [
+      87,
+      11,
+      381,
+      390
+    ],
+    "hash": "3bcf34c079bf474b844f77ea8db4bbd6a7c4cbd93e39e35e2dbc9ac7a707abdb"
+  },
+  {
+    "id": 28,
+    "pose": "tapL",
+    "direction": "N",
+    "source": "tapL.png",
+    "bounding_box": [
+      489,
+      6,
+      768,
+      388
+    ],
+    "hash": "21f216595c91cc2615d60db49c8d681888923fa87f64b62d51c3719323d4bcb8"
+  },
+  {
+    "id": 29,
+    "pose": "tapL",
+    "direction": "NE",
+    "source": "tapL.png",
+    "bounding_box": [
+      889,
+      14,
+      1176,
+      389
+    ],
+    "hash": "069af4a56b55548adbf32849eab2fb720b72915ebf98d7ce67852ea805b34457"
+  },
+  {
+    "id": 30,
+    "pose": "tapL",
+    "direction": "W",
+    "source": "tapL.png",
+    "bounding_box": [
+      83,
+      413,
+      395,
+      796
+    ],
+    "hash": "72743d5fe5ea3754cd6235d4cade2d3808598a6dc423bb85cb3c514b0c22d868"
+  },
+  {
+    "id": 31,
+    "pose": "tapL",
+    "direction": "CENTER",
+    "source": "tapL.png",
+    "bounding_box": [
+      478,
+      415,
+      787,
+      799
+    ],
+    "hash": "252d5e64c540753e980eeeadcd268dc211b58527ea0bce490f77a77ebabea2de"
+  },
+  {
+    "id": 32,
+    "pose": "tapL",
+    "direction": "E",
+    "source": "tapL.png",
+    "bounding_box": [
+      864,
+      413,
+      1181,
+      797
+    ],
+    "hash": "8f14d38bd2306a9e6b323e4c8682a893a635b1210cd8eb68aaf844a67a910d6e"
+  },
+  {
+    "id": 33,
+    "pose": "tapL",
+    "direction": "SW",
+    "source": "tapL.png",
+    "bounding_box": [
+      64,
+      826,
+      387,
+      1213
+    ],
+    "hash": "231d725e8c1364811b969a9a67299b9eeb5ca3a81888e4c7389471df978f9a32"
+  },
+  {
+    "id": 34,
+    "pose": "tapL",
+    "direction": "S",
+    "source": "tapL.png",
+    "bounding_box": [
+      481,
+      835,
+      785,
+      1218
+    ],
+    "hash": "8cb38f1d13d5d72e012e2452a1f53fb1ad1e08dc62b1e4b273b1809e5f226b88"
+  },
+  {
+    "id": 35,
+    "pose": "tapL",
+    "direction": "SE",
+    "source": "tapL.png",
+    "bounding_box": [
+      874,
+      827,
+      1201,
+      1217
+    ],
+    "hash": "0c094b3d089bc4cb72bca41b47d0cfc9924258aaf640989c0c0c01cde9c54f55"
+  },
+  {
+    "id": 36,
+    "pose": "tapR",
+    "direction": "NW",
+    "source": "tapR.png",
+    "bounding_box": [
+      96,
+      13,
+      350,
+      371
+    ],
+    "hash": "c34173639ec0c39132e824cd26daa24d97fde23c5d2172699426e18ef6d22e85"
+  },
+  {
+    "id": 37,
+    "pose": "tapR",
+    "direction": "N",
+    "source": "tapR.png",
+    "bounding_box": [
+      498,
+      18,
+      754,
+      370
+    ],
+    "hash": "1d620cac516ad74a4e761ecd23ce18beea03d617014db67017746d413a10bbaf"
+  },
+  {
+    "id": 38,
+    "pose": "tapR",
+    "direction": "NE",
+    "source": "tapR.png",
+    "bounding_box": [
+      911,
+      15,
+      1170,
+      371
+    ],
+    "hash": "8dcd810f67a5f78ada93169b7a2889a5cf0696dc43842109b8f86973149899a5"
+  },
+  {
+    "id": 39,
+    "pose": "tapR",
+    "direction": "W",
+    "source": "tapR.png",
+    "bounding_box": [
+      86,
+      423,
+      363,
+      782
+    ],
+    "hash": "271404c6cda45a68c44ac675b61a5c36a387daf8f4ad1c0c1c263853a7aa0f20"
+  },
+  {
+    "id": 40,
+    "pose": "tapR",
+    "direction": "CENTER",
+    "source": "tapR.png",
+    "bounding_box": [
+      485,
+      417,
+      772,
+      784
+    ],
+    "hash": "9ca2764903a501aae2a7d6157b3d5743d69da966d0518ffa68050ab4329aba68"
+  },
+  {
+    "id": 41,
+    "pose": "tapR",
+    "direction": "E",
+    "source": "tapR.png",
+    "bounding_box": [
+      902,
+      424,
+      1177,
+      782
+    ],
+    "hash": "5d1bb1fbeb1c9738b265537a52865ac0c3683befebf73cbc14b75de53103520b"
+  },
+  {
+    "id": 42,
+    "pose": "tapR",
+    "direction": "SW",
+    "source": "tapR.png",
+    "bounding_box": [
+      75,
+      825,
+      372,
+      1204
+    ],
+    "hash": "b8da25c5a45eb6c688edda3bd15ad81a1234574093c90225b8d831edca8ba7e4"
+  },
+  {
+    "id": 43,
+    "pose": "tapR",
+    "direction": "S",
+    "source": "tapR.png",
+    "bounding_box": [
+      477,
+      837,
+      774,
+      1203
+    ],
+    "hash": "f2c1c85cfed68e9e4a711509978c5ccf4a12485ee9f747ff6db45ecc14a56cd2"
+  },
+  {
+    "id": 44,
+    "pose": "tapR",
+    "direction": "SE",
+    "source": "tapR.png",
+    "bounding_box": [
+      891,
+      826,
+      1184,
+      1204
+    ],
+    "hash": "f39a4a096da51cdf5a8ed602863761c9cd58e651d1f0762066c94030d65fc56d"
+  },
+  {
+    "id": 45,
+    "pose": "drag",
+    "direction": "NW",
+    "source": "drag.png",
+    "bounding_box": [
+      70,
+      14,
+      355,
+      378
+    ],
+    "hash": "49cf865c854e84c093ed5d840d84ff3e95363018d67e97fb585ea1a8ca1ef013"
+  },
+  {
+    "id": 46,
+    "pose": "drag",
+    "direction": "N",
+    "source": "drag.png",
+    "bounding_box": [
+      492,
+      12,
+      762,
+      379
+    ],
+    "hash": "a60e25f177a28db749e04c15cbc3ff5ad22f85ed8681015fe0fd355d226f7f13"
+  },
+  {
+    "id": 47,
+    "pose": "drag",
+    "direction": "NE",
+    "source": "drag.png",
+    "bounding_box": [
+      904,
+      15,
+      1190,
+      376
+    ],
+    "hash": "aedfb6823cd891d4bd344737c1f8eaf76f5e7f936c96bb10c1ebea07f15a4906"
+  },
+  {
+    "id": 48,
+    "pose": "drag",
+    "direction": "W",
+    "source": "drag.png",
+    "bounding_box": [
+      63,
+      427,
+      371,
+      785
+    ],
+    "hash": "7233449f208eeea1c151e67e66ce58018556a94c65d2f826cf6dc803c0a9dc3c"
+  },
+  {
+    "id": 49,
+    "pose": "drag",
+    "direction": "CENTER",
+    "source": "drag.png",
+    "bounding_box": [
+      481,
+      417,
+      777,
+      788
+    ],
+    "hash": "adad9111bf58b3d33bedf2e3a13f5f46d1e374eb4a5d099bef0dacdf3af97296"
+  },
+  {
+    "id": 50,
+    "pose": "drag",
+    "direction": "E",
+    "source": "drag.png",
+    "bounding_box": [
+      890,
+      424,
+      1202,
+      785
+    ],
+    "hash": "13744fe73b3c4c1bac99aba745d9de3db7e5ff96725fe9a1014cddc5d394b717"
+  },
+  {
+    "id": 51,
+    "pose": "drag",
+    "direction": "SW",
+    "source": "drag.png",
+    "bounding_box": [
+      62,
+      831,
+      380,
+      1209
+    ],
+    "hash": "2450d9987563a53b9193e1d3b9111d3e7282eabb8ac69718bdf646756ddf77a4"
+  },
+  {
+    "id": 52,
+    "pose": "drag",
+    "direction": "S",
+    "source": "drag.png",
+    "bounding_box": [
+      471,
+      837,
+      781,
+      1209
+    ],
+    "hash": "95b47b4e2a09ccb22b27b803c730083e94badc1da97d77acee2cf43cf0d7a556"
+  },
+  {
+    "id": 53,
+    "pose": "drag",
+    "direction": "SE",
+    "source": "drag.png",
+    "bounding_box": [
+      882,
+      828,
+      1200,
+      1210
+    ],
+    "hash": "a8a4007330644a94a68d41a986a1eb65dbe947822c5c3a02b2f8dfaf0ca141d3"
+  },
+  {
+    "id": 54,
+    "pose": "scroll",
+    "direction": "NW",
+    "source": "scroll.png",
+    "bounding_box": [
+      98,
+      31,
+      389,
+      350
+    ],
+    "hash": "51dbed204f03b6465f5f430173436c10d83b0dcc9d14db87a43d3f0ac9b2059f"
+  },
+  {
+    "id": 55,
+    "pose": "scroll",
+    "direction": "N",
+    "source": "scroll.png",
+    "bounding_box": [
+      479,
+      21,
+      780,
+      353
+    ],
+    "hash": "7fb2874d75c3195a4c26c45631aaafadcdafe2e17e850fbaaf387f4628032b7d"
+  },
+  {
+    "id": 56,
+    "pose": "scroll",
+    "direction": "NE",
+    "source": "scroll.png",
+    "bounding_box": [
+      873,
+      32,
+      1163,
+      351
+    ],
+    "hash": "bb36013767bbfae8bf773f54b1f6e52c9d87ad35347bb04afd9990912adb43c5"
+  },
+  {
+    "id": 57,
+    "pose": "scroll",
+    "direction": "W",
+    "source": "scroll.png",
+    "bounding_box": [
+      92,
+      427,
+      374,
+      757
+    ],
+    "hash": "2e61ad0688c29865bc3d881d4945a74c4d3897c97aa7a79a165e0668628a6a48"
+  },
+  {
+    "id": 58,
+    "pose": "scroll",
+    "direction": "CENTER",
+    "source": "scroll.png",
+    "bounding_box": [
+      467,
+      427,
+      786,
+      762
+    ],
+    "hash": "5702d4914717960bc7ccd76fbb8e68f0dd453a95c183bd996f23fe1b43be9e3b"
+  },
+  {
+    "id": 59,
+    "pose": "scroll",
+    "direction": "E",
+    "source": "scroll.png",
+    "bounding_box": [
+      878,
+      431,
+      1165,
+      757
+    ],
+    "hash": "58deabe8d81771003dca06d93cda6ee0595a22adc4d692495a2792d2a8dc84e2"
+  },
+  {
+    "id": 60,
+    "pose": "scroll",
+    "direction": "SW",
+    "source": "scroll.png",
+    "bounding_box": [
+      84,
+      833,
+      394,
+      1187
+    ],
+    "hash": "2990555c4e4750ff873f3d8360d5b4a1d982ce9f8bb217e851e135628c544509"
+  },
+  {
+    "id": 61,
+    "pose": "scroll",
+    "direction": "S",
+    "source": "scroll.png",
+    "bounding_box": [
+      460,
+      846,
+      794,
+      1192
+    ],
+    "hash": "672a525b08cd1f5607aaac3029360e11a680f2c47ebc299f354cada8d90b4458"
+  },
+  {
+    "id": 62,
+    "pose": "scroll",
+    "direction": "SE",
+    "source": "scroll.png",
+    "bounding_box": [
+      871,
+      836,
+      1188,
+      1185
+    ],
+    "hash": "167a65712cd7a3d4349c3c8c424100f79f17799d47a6c68efcad352c8f5ee2d2"
+  },
+  {
+    "id": 63,
+    "pose": "happy",
+    "direction": "NW",
+    "source": "happy.png",
+    "bounding_box": [
+      72,
+      10,
+      357,
+      370
+    ],
+    "hash": "4be2c0a0857aa830094ebc644851714b7fd1a8e89922df7eba71c45dbe3c7a8f"
+  },
+  {
+    "id": 64,
+    "pose": "happy",
+    "direction": "N",
+    "source": "happy.png",
+    "bounding_box": [
+      501,
+      21,
+      760,
+      369
+    ],
+    "hash": "835ce889cade232a3088d9d66853b256bc097546a58cb811be5f5e6b5e67345a"
+  },
+  {
+    "id": 65,
+    "pose": "happy",
+    "direction": "NE",
+    "source": "happy.png",
+    "bounding_box": [
+      908,
+      9,
+      1187,
+      368
+    ],
+    "hash": "bb639367dbcbc14b0046bc35c69c102a422cd7c556b6d7d5a8d8ca17c42df236"
+  },
+  {
+    "id": 66,
+    "pose": "happy",
+    "direction": "W",
+    "source": "happy.png",
+    "bounding_box": [
+      81,
+      410,
+      355,
+      778
+    ],
+    "hash": "8e2c0b011f13f0c7d67b7efe54ebfd1dd067835db3186c25d48038af03992839"
+  },
+  {
+    "id": 67,
+    "pose": "happy",
+    "direction": "CENTER",
+    "source": "happy.png",
+    "bounding_box": [
+      485,
+      407,
+      768,
+      784
+    ],
+    "hash": "f33831ab88de6d1f7abec55c1155bc3bc8db081677a29a2b900259c4d4ec04bc"
+  },
+  {
+    "id": 68,
+    "pose": "happy",
+    "direction": "E",
+    "source": "happy.png",
+    "bounding_box": [
+      912,
+      411,
+      1187,
+      779
+    ],
+    "hash": "88958aedbd2ac8eb88c2b085a611a8953fd8c9c131e40dbe3aab4b5ef44f8917"
+  },
+  {
+    "id": 69,
+    "pose": "happy",
+    "direction": "SW",
+    "source": "happy.png",
+    "bounding_box": [
+      68,
+      816,
+      369,
+      1192
+    ],
+    "hash": "a907a24b7795791c931b0a66dad86f0016973b2f0871a57b50ee98cfdf18f7d3"
+  },
+  {
+    "id": 70,
+    "pose": "happy",
+    "direction": "S",
+    "source": "happy.png",
+    "bounding_box": [
+      485,
+      825,
+      768,
+      1204
+    ],
+    "hash": "04a64984f477f9a311f8b49aaa3080f81f638f4aad0b1f31957c0673c708124d"
+  },
+  {
+    "id": 71,
+    "pose": "happy",
+    "direction": "SE",
+    "source": "happy.png",
+    "bounding_box": [
+      895,
+      819,
+      1183,
+      1192
+    ],
+    "hash": "985dbbf772a452aed03f3689634e1c1cca32d8898b8f7329a02085b998db16cd"
+  },
+  {
+    "id": 72,
+    "pose": "volume",
+    "direction": "NW",
+    "source": "volume.png",
+    "bounding_box": [
+      94,
+      5,
+      355,
+      370
+    ],
+    "hash": "72dd8f67a6bcf09a94dcabab13c829852ed611549098d52ca39f5abdbc682aec"
+  },
+  {
+    "id": 73,
+    "pose": "volume",
+    "direction": "N",
+    "source": "volume.png",
+    "bounding_box": [
+      500,
+      18,
+      761,
+      370
+    ],
+    "hash": "006ea427861ffc095839ed62b48bce70c7b816b8c935c1e3dd75a5ee28a04310"
+  },
+  {
+    "id": 74,
+    "pose": "volume",
+    "direction": "NE",
+    "source": "volume.png",
+    "bounding_box": [
+      906,
+      5,
+      1167,
+      371
+    ],
+    "hash": "1ada0563a4faa1e79a47830d6bab0e21b720b4eb0173f166421b4226b6ca8c09"
+  },
+  {
+    "id": 75,
+    "pose": "volume",
+    "direction": "W",
+    "source": "volume.png",
+    "bounding_box": [
+      80,
+      397,
+      357,
+      779
+    ],
+    "hash": "923e79a2d5bac22e58e98964b6586e4ab523c1b65f0697c22d6e1760448218a2"
+  },
+  {
+    "id": 76,
+    "pose": "volume",
+    "direction": "CENTER",
+    "source": "volume.png",
+    "bounding_box": [
+      483,
+      395,
+      773,
+      780
+    ],
+    "hash": "7b7b4b660727e46812e2ca2cb8d55c9e1c0757e36acc3ce1947fd361ad4e1b5d"
+  },
+  {
+    "id": 77,
+    "pose": "volume",
+    "direction": "E",
+    "source": "volume.png",
+    "bounding_box": [
+      902,
+      397,
+      1176,
+      780
+    ],
+    "hash": "7d4461f8990c4c94ab4f7ea362315d193e9133cb09ddccf80e898b24ff2ae761"
+  },
+  {
+    "id": 78,
+    "pose": "volume",
+    "direction": "SW",
+    "source": "volume.png",
+    "bounding_box": [
+      81,
+      804,
+      378,
+      1210
+    ],
+    "hash": "9faada2d45b1dc65784f832bccf728c3f7102022770ce9c741b09eb6fb5cd42e"
+  },
+  {
+    "id": 79,
+    "pose": "volume",
+    "direction": "S",
+    "source": "volume.png",
+    "bounding_box": [
+      477,
+      809,
+      774,
+      1210
+    ],
+    "hash": "278213f997e80943e1f354408fd91ddd65a4e7c39c93c01c0c73ef62ab1b0d49"
+  },
+  {
+    "id": 80,
+    "pose": "volume",
+    "direction": "SE",
+    "source": "volume.png",
+    "bounding_box": [
+      879,
+      801,
+      1181,
+      1211
+    ],
+    "hash": "c210f79918303eb66e227b3febc05a393f51d86843ede8f5e5a0b63eaa042065"
+  },
+  {
+    "id": 81,
+    "pose": "dizzy",
+    "direction": "NW",
+    "source": "dizzy.png",
+    "bounding_box": [
+      106,
+      29,
+      385,
+      368
+    ],
+    "hash": "eb6a515d70de5e92b569f09e22ae1358eabdb471c626cbd660a7577644b0c826"
+  },
+  {
+    "id": 82,
+    "pose": "dizzy",
+    "direction": "N",
+    "source": "dizzy.png",
+    "bounding_box": [
+      490,
+      36,
+      751,
+      367
+    ],
+    "hash": "2d97f3b0103a8decee90db44b27e0a14f98c373179cb0c529658bca09cc04403"
+  },
+  {
+    "id": 83,
+    "pose": "dizzy",
+    "direction": "NE",
+    "source": "dizzy.png",
+    "bounding_box": [
+      880,
+      35,
+      1155,
+      365
+    ],
+    "hash": "4f890ade4c8d0a7bda38c4270aab753a2fc324bcfd8994d56653ca65737377a2"
+  },
+  {
+    "id": 84,
+    "pose": "dizzy",
+    "direction": "W",
+    "source": "dizzy.png",
+    "bounding_box": [
+      91,
+      432,
+      377,
+      766
+    ],
+    "hash": "4883f62eb95705b20589ae052636b54398a69e745117a0a1793c6e214c968aaf"
+  },
+  {
+    "id": 85,
+    "pose": "dizzy",
+    "direction": "CENTER",
+    "source": "dizzy.png",
+    "bounding_box": [
+      477,
+      429,
+      782,
+      773
+    ],
+    "hash": "84f980186909c09b4aa48ad4ae763ae28fd4cabab2a3c0abc6abe9d3011feb1f"
+  },
+  {
+    "id": 86,
+    "pose": "dizzy",
+    "direction": "E",
+    "source": "dizzy.png",
+    "bounding_box": [
+      877,
+      434,
+      1162,
+      768
+    ],
+    "hash": "f65335c5e275a9466005fe097d6450badae9448116b220fc977678fcfe1dca8c"
+  },
+  {
+    "id": 87,
+    "pose": "dizzy",
+    "direction": "SW",
+    "source": "dizzy.png",
+    "bounding_box": [
+      86,
+      838,
+      385,
+      1200
+    ],
+    "hash": "2faa4f7ba8e8d1359a0aa58cf6b9173076a3463d6bc2c3c4f87aa797a77b3875"
+  },
+  {
+    "id": 88,
+    "pose": "dizzy",
+    "direction": "S",
+    "source": "dizzy.png",
+    "bounding_box": [
+      470,
+      852,
+      779,
+      1207
+    ],
+    "hash": "67d817be8917a990d612c0dc21407c677bfa42f88880bac6684b6124c414b4dc"
+  },
+  {
+    "id": 89,
+    "pose": "dizzy",
+    "direction": "SE",
+    "source": "dizzy.png",
+    "bounding_box": [
+      883,
+      838,
+      1182,
+      1201
+    ],
+    "hash": "0aae2fb4b5082c5480db8d3edbcc40e01d0c43eee5540bf7fdcdb119822877bc"
+  },
+  {
+    "id": 90,
+    "pose": "open",
+    "direction": "NW",
+    "source": "open.png",
+    "bounding_box": [
+      79,
+      22,
+      345,
+      377
+    ],
+    "hash": "2fca3de6a38e1aa34b673b84fb706a26633086c9077b8d7f2e0815ce2a6d410b"
+  },
+  {
+    "id": 91,
+    "pose": "open",
+    "direction": "N",
+    "source": "open.png",
+    "bounding_box": [
+      486,
+      19,
+      764,
+      378
+    ],
+    "hash": "0a93d3a140b0f90027aac68b79db3cfaaa8e101fbdde0c062c62ec57d3049654"
+  },
+  {
+    "id": 92,
+    "pose": "open",
+    "direction": "NE",
+    "source": "open.png",
+    "bounding_box": [
+      908,
+      22,
+      1175,
+      377
+    ],
+    "hash": "1ea07123f06c79cd8398668c7081ba20082c079905e14d4531f1e357e072c6f2"
+  },
+  {
+    "id": 93,
+    "pose": "open",
+    "direction": "W",
+    "source": "open.png",
+    "bounding_box": [
+      88,
+      421,
+      351,
+      779
+    ],
+    "hash": "a53a4aeb9b244a7e23c1a3fefdc74013b8ce43e771721526a9edfdfed6163dc5"
+  },
+  {
+    "id": 94,
+    "pose": "open",
+    "direction": "CENTER",
+    "source": "open.png",
+    "bounding_box": [
+      475,
+      416,
+      768,
+      778
+    ],
+    "hash": "1cc9dfb5d99edaa844997b802d0eb24508dcc5f4f790ff0407b5def8afe44d3e"
+  },
+  {
+    "id": 95,
+    "pose": "open",
+    "direction": "E",
+    "source": "open.png",
+    "bounding_box": [
+      900,
+      427,
+      1166,
+      778
+    ],
+    "hash": "4964ba1c53da70f8e6e759a10f79dc7e76a750fa0e655c89828dacdc92ae05a9"
+  },
+  {
+    "id": 96,
+    "pose": "open",
+    "direction": "SW",
+    "source": "open.png",
+    "bounding_box": [
+      64,
+      824,
+      357,
+      1200
+    ],
+    "hash": "066045b03a21992743b910fe84eae50bbdba185bfbab6129374eb09c8457f3d0"
+  },
+  {
+    "id": 97,
+    "pose": "open",
+    "direction": "S",
+    "source": "open.png",
+    "bounding_box": [
+      473,
+      829,
+      772,
+      1203
+    ],
+    "hash": "bcc1ae2e8f51622f35216bf74046ac11de8499c5128f8d57c064b789bcaad33d"
+  },
+  {
+    "id": 98,
+    "pose": "open",
+    "direction": "SE",
+    "source": "open.png",
+    "bounding_box": [
+      888,
+      827,
+      1191,
+      1199
+    ],
+    "hash": "ad1eec42e98c79d00c122994b6015dae875d5a410db695d3db07c5c950c88bfc"
+  },
+  {
+    "id": 99,
+    "pose": "sleep",
+    "direction": "NW",
+    "source": "sleep.png",
+    "bounding_box": [
+      75,
+      21,
+      391,
+      364
+    ],
+    "hash": "5f68a805f57433dde32bb3a6a3f524182837e903085e200e9486150352ef24a1"
+  },
+  {
+    "id": 100,
+    "pose": "sleep",
+    "direction": "N",
+    "source": "sleep.png",
+    "bounding_box": [
+      471,
+      29,
+      765,
+      370
+    ],
+    "hash": "d0b2eaf08aac9e562e719a7dc7aecc75956cba509d69647d30ed5d599247a279"
+  },
+  {
+    "id": 101,
+    "pose": "sleep",
+    "direction": "NE",
+    "source": "sleep.png",
+    "bounding_box": [
+      850,
+      23,
+      1181,
+      364
+    ],
+    "hash": "21d266940349affd98f16fdd2989b0210f200b7ec1369ea318b535e91c35020b"
+  },
+  {
+    "id": 102,
+    "pose": "sleep",
+    "direction": "W",
+    "source": "sleep.png",
+    "bounding_box": [
+      77,
+      414,
+      387,
+      773
+    ],
+    "hash": "dadcd99bbb3d7a991ebc5e4aa887927daf9ce505ea8450a100a3da763d37e7de"
+  },
+  {
+    "id": 103,
+    "pose": "sleep",
+    "direction": "CENTER",
+    "source": "sleep.png",
+    "bounding_box": [
+      466,
+      408,
+      788,
+      779
+    ],
+    "hash": "9a6d7cbc8b75f819a8daa9893a6a168491e69c21aeef395fe89fa3021fd4e0da"
+  },
+  {
+    "id": 104,
+    "pose": "sleep",
+    "direction": "E",
+    "source": "sleep.png",
+    "bounding_box": [
+      870,
+      414,
+      1177,
+      771
+    ],
+    "hash": "bf75252722650bb315fcb990668c4565a9fbbed0490f38a057e98360af0f778f"
+  },
+  {
+    "id": 105,
+    "pose": "sleep",
+    "direction": "SW",
+    "source": "sleep.png",
+    "bounding_box": [
+      55,
+      824,
+      400,
+      1196
+    ],
+    "hash": "40ab780558012790f800390d5532324bbba0d695ec49c6fef54327bc7d4fdc4c"
+  },
+  {
+    "id": 106,
+    "pose": "sleep",
+    "direction": "S",
+    "source": "sleep.png",
+    "bounding_box": [
+      454,
+      824,
+      788,
+      1200
+    ],
+    "hash": "bd01ae3fdea773a903c411adfddbfa55bd1de4a247f7ab852a951d7c2f526e46"
+  },
+  {
+    "id": 107,
+    "pose": "sleep",
+    "direction": "SE",
+    "source": "sleep.png",
+    "bounding_box": [
+      860,
+      823,
+      1183,
+      1198
+    ],
+    "hash": "9e1ef7fa9eced0848758e5b56c3aaadcc23785624929ce422ce796d9dc4e03e9"
+  },
+  {
+    "id": 108,
+    "pose": "wake",
+    "direction": "NW",
+    "source": "wake.png",
+    "bounding_box": [
+      87,
+      5,
+      354,
+      385
+    ],
+    "hash": "c6f76bcdeebb7ba575815066dde4ff7236c9ce831e89fd361fd5af24ad3d4322"
+  },
+  {
+    "id": 109,
+    "pose": "wake",
+    "direction": "N",
+    "source": "wake.png",
+    "bounding_box": [
+      503,
+      6,
+      758,
+      384
+    ],
+    "hash": "30fc62edb1b7432d5c8c6eaede0f8542efe301320ebdd26781971720104090cd"
+  },
+  {
+    "id": 110,
+    "pose": "wake",
+    "direction": "NE",
+    "source": "wake.png",
+    "bounding_box": [
+      911,
+      5,
+      1180,
+      385
+    ],
+    "hash": "506d6878e282bf3f37d9f8ecc986c4e1bf46b7b95901c75d77094bbd306aa666"
+  },
+  {
+    "id": 111,
+    "pose": "wake",
+    "direction": "W",
+    "source": "wake.png",
+    "bounding_box": [
+      123,
+      401,
+      347,
+      784
+    ],
+    "hash": "8d6c812e26a474b722e47bbd13ef58e79972c96c071e4276d4ac62e0698dff68"
+  },
+  {
+    "id": 112,
+    "pose": "wake",
+    "direction": "CENTER",
+    "source": "wake.png",
+    "bounding_box": [
+      493,
+      404,
+      770,
+      781
+    ],
+    "hash": "398a672c17facfc68ed7c029396b939f13f72c35c351ab4c4ce8a7ec156a107f"
+  },
+  {
+    "id": 113,
+    "pose": "wake",
+    "direction": "E",
+    "source": "wake.png",
+    "bounding_box": [
+      916,
+      402,
+      1144,
+      783
+    ],
+    "hash": "b4ef31fc5c8af6fce0f6a653bb639bb5c17d127c19119cbb49005f350bf9f06e"
+  },
+  {
+    "id": 114,
+    "pose": "wake",
+    "direction": "SW",
+    "source": "wake.png",
+    "bounding_box": [
+      76,
+      807,
+      356,
+      1207
+    ],
+    "hash": "9ea0252d58e6889a88b987f5445876e7745f00d618c414971bc5af83adf1fe9b"
+  },
+  {
+    "id": 115,
+    "pose": "wake",
+    "direction": "S",
+    "source": "wake.png",
+    "bounding_box": [
+      489,
+      808,
+      771,
+      1208
+    ],
+    "hash": "6bfcf47b205ba05e3c0d46bc0edf7893262b929eaf9f57285156af26e8698b0a"
+  },
+  {
+    "id": 116,
+    "pose": "wake",
+    "direction": "SE",
+    "source": "wake.png",
+    "bounding_box": [
+      905,
+      807,
+      1190,
+      1206
+    ],
+    "hash": "482c7e574f95d1cb2a339c86999d91419beb308f02abe6d2c40c45b2e349c5a5"
+  },
+  {
+    "id": 117,
+    "pose": "runMid",
+    "direction": "NW",
+    "source": "runMid.png",
+    "bounding_box": [
+      106,
+      21,
+      366,
+      389
+    ],
+    "hash": "05c737dd73a1cce680b9aaa8369198e8fa08e4390c2247d2b788ad4bd05be297"
+  },
+  {
+    "id": 118,
+    "pose": "runMid",
+    "direction": "N",
+    "source": "runMid.png",
+    "bounding_box": [
+      499,
+      16,
+      755,
+      390
+    ],
+    "hash": "0fa7ecb408b0e64984feda525a371742765eb38d569e113fc4e1bf4950c6e894"
+  },
+  {
+    "id": 119,
+    "pose": "runMid",
+    "direction": "NE",
+    "source": "runMid.png",
+    "bounding_box": [
+      894,
+      22,
+      1156,
+      390
+    ],
+    "hash": "a6b39cfbb8d08c0bec5a7b8237b7213cfb2068e0b7b76aa492279581a2d29b0a"
+  },
+  {
+    "id": 120,
+    "pose": "runMid",
+    "direction": "W",
+    "source": "runMid.png",
+    "bounding_box": [
+      114,
+      424,
+      387,
+      790
+    ],
+    "hash": "16985f8535aca82dcf67341e04b0fd33d5c701f2aa364303ad35a43658df95df"
+  },
+  {
+    "id": 121,
+    "pose": "runMid",
+    "direction": "CENTER",
+    "source": "runMid.png",
+    "bounding_box": [
+      484,
+      420,
+      764,
+      791
+    ],
+    "hash": "2e471ba045953aa480b900ddde74a63a9e1886b5e3b96b39ab9464efb4dc9d9c"
+  },
+  {
+    "id": 122,
+    "pose": "runMid",
+    "direction": "E",
+    "source": "runMid.png",
+    "bounding_box": [
+      877,
+      425,
+      1152,
+      790
+    ],
+    "hash": "e33112a7af22e0f3cc9949f373536aefc5141ef7087db73e9969d6f9be5e2b0c"
+  },
+  {
+    "id": 123,
+    "pose": "runMid",
+    "direction": "SW",
+    "source": "runMid.png",
+    "bounding_box": [
+      89,
+      818,
+      384,
+      1203
+    ],
+    "hash": "ba7660d438d948e02b799536c9ccbafdfc86ca596c2c56d396fc196d0c55bda8"
+  },
+  {
+    "id": 124,
+    "pose": "runMid",
+    "direction": "S",
+    "source": "runMid.png",
+    "bounding_box": [
+      482,
+      824,
+      771,
+      1204
+    ],
+    "hash": "ba7305e1bb2b72d5ca25caad8832ffd3f05aea6faa323f8419e8611a80542c92"
+  },
+  {
+    "id": 125,
+    "pose": "runMid",
+    "direction": "SE",
+    "source": "runMid.png",
+    "bounding_box": [
+      879,
+      823,
+      1170,
+      1204
+    ],
+    "hash": "940c98ca8de1d9547e86dbc199b7d57e361737acff2ec9148872567a336b7477"
+  }
+]
